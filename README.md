@@ -1,2 +1,3 @@
 # codecatalyst
-This is my hackathon project
+This is my hackathon project.
+Thank you
